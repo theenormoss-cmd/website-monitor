@@ -1,15 +1,17 @@
 # Website Availability Monitor
 
-A lightweight Bash monitoring tool that checks the HTTP status of multiple websites, records structured logs, and triggers real-time webhook alerts during outages.
-
-## Features
-- **Multi-Site Monitoring:** Checks a configurable array of URLs.
-- **Structured Logging:** Outputs timestamped `INFO`, `WARN`, and `ERROR` logs.
-- **Defensive Error Handling:** Validates dependencies (`curl`) and handles DNS/timeout failures gracefully.
-- **Secure Alerting:** Supports Discord/Slack webhooks via environment variables.
+A lightweight Bash monitoring tool that checks website HTTP statuses and triggers real-time webhook alerts during outages.
 
 ## Usage
 1. Make the script executable:
    ```bash
    chmod +x monitor.sh
-
+```
+2. (Optional) Set your webhook URL environment variable:
+   ```bash
+   export WEBHOOK_URL="YOUR_WEBHOOK_URL"
+  ```
+3. Run the monitor:
+   ```bash
+   ./monitor.sh
+  ```
